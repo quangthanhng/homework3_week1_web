@@ -1,0 +1,455 @@
+<DOCUMENT filename="index.html">
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IS Training Camp</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Skip Link for Accessibility -->
+    <a href="#home" class="sr-only">Skip to main content</a>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="assets/images/logo.jpg" alt="IS Training Camp Logo" class="logo">
+                <span class="brand-text">IS Training Camp</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Trang chủ</a></li>
+                <li><a href="#about" class="nav-link">Giới thiệu</a></li>
+                <li><a href="#schedule" class="nav-link">Lịch trình</a></li>
+                <li><a href="#gallery" class="nav-link">Thư viện</a></li>
+                <li><a href="#contact" class="nav-link">Liên hệ</a></li>
+                <li><a href="#register" class="nav-link btn-register-nav">Đăng ký</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <!-- Theme Toggle Button -->
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">Information System Training Camp 2025</h1>
+            <p class="hero-subtitle animate-fade-in-delay">Nơi khởi đầu hành trình chinh phục công nghệ thông tin</p>
+            <div class="countdown animate-fade-in-delay-2">
+                <div class="countdown-item">
+                    <span class="countdown-value" id="days">00</span>
+                    <span class="countdown-label">Ngày</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="hours">00</span>
+                    <span class="countdown-label">Giờ</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="minutes">00</span>
+                    <span class="countdown-label">Phút</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="seconds">00</span>
+                    <span class="countdown-label">Giây</span>
+                </div>
+            </div>
+            <div class="hero-buttons animate-fade-in-delay-3">
+                <a href="#register" class="btn btn-primary">Đăng ký ngay</a>
+                <a href="#about" class="btn btn-secondary">Tìm hiểu thêm</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Giới thiệu về trại</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Khám phá chương trình đào tạo toàn diện và chuyên nghiệp</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Trại Rèn Luyện Hệ Thống Thông Tin</h3>
+                    <p>IS Training Camp là chương trình đào tạo chuyên sâu dành cho sinh viên và những người đam mê công nghệ thông tin. Với đội ngũ giảng viên giàu kinh nghiệm và chương trình học hiện đại, chúng tôi cam kết mang đến cho bạn những kiến thức và kỹ năng thiết yếu.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">🎯</div>
+                            <div class="feature-content">
+                                <h4>Mục tiêu</h4>
+                                <p>Trang bị kiến thức nền tảng và kỹ năng thực hành về hệ thống thông tin, phát triển tư duy giải quyết vấn đề và làm việc nhóm hiệu quả.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🚀</div>
+                            <div class="feature-content">
+                                <h4>Kết quả mong đợi</h4>
+                                <p>Sau khóa học, bạn sẽ có khả năng phát triển ứng dụng web, hiểu rõ về cơ sở dữ liệu, và nắm vững quy trình phát triển phần mềm chuyên nghiệp.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">💡</div>
+                            <div class="feature-content">
+                                <h4>Phương pháp</h4>
+                                <p>Học tập thông qua dự án thực tế, kết hợp lý thuyết và thực hành, được hướng dẫn trực tiếp bởi các chuyên gia trong ngành.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="assets/images/about-camp.jpg" alt="Hình ảnh giới thiệu về trại">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Lịch trình chương trình</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Khám phá các hoạt động phong phú trong suốt khóa học</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="timeline-date">Ngày 1-2</span>
+                        <h3>Khởi động và Nền tảng</h3>
+                        <p>Giới thiệu về hệ thống thông tin, HTML/CSS cơ bản, Git và GitHub</p>
+                        <ul>
+                            <li>Buổi khai mạc và team building</li>
+                            <li>Cơ bản về Web Development</li>
+                            <li>Version Control với Git</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="timeline-date">Ngày 3-5</span>
+                        <h3>JavaScript & Lập trình</h3>
+                        <p>JavaScript cơ bản đến nâng cao, DOM manipulation, ES6+</p>
+                        <ul>
+                            <li>JavaScript fundamentals</li>
+                            <li>DOM và Events</li>
+                            <li>Async Programming</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="timeline-date">Ngày 6-8</span>
+                        <h3>Backend & Database</h3>
+                        <p>Node.js, Express, MongoDB/MySQL, RESTful API</p>
+                        <ul>
+                            <li>Server-side Programming</li>
+                            <li>Database Design</li>
+                            <li>API Development</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="timeline-date">Ngày 9-10</span>
+                        <h3>Dự án cuối khóa</h3>
+                        <p>Thực hiện dự án nhóm, presentation và trao giải</p>
+                        <ul>
+                            <li>Phát triển dự án thực tế</li>
+                            <li>Presentation Skills</li>
+                            <li>Lễ bế mạc và trao chứng chỉ</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Thư viện ảnh</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Những khoảnh khắc đáng nhớ từ các khóa trước</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/images/programming-session.jpg" alt="Buổi học lập trình" data-src="assets/images/programming-session.jpg">
+                    <div class="gallery-overlay">
+                        <h4>Buổi học lập trình</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/team-building.jpg" alt="Team Building" data-src="assets/images/team-building.jpg">
+                    <div class="gallery-overlay">
+                        <h4>Team Building</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/workshop.jpg" alt="Workshop chuyên đề" data-src="assets/images/workshop.jpg">
+                    <div class="gallery-overlay">
+                        <h4>Workshop chuyên đề</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/project-presentation.jpg" alt="Thuyết trình dự án" data-src="assets/images/project-presentation.jpg">
+                    <div class="gallery-overlay">
+                        <h4>Thuyết trình dự án</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/coding-challenge.jpg" alt="Coding Challenge" data-src="assets/images/coding-challenge.jpg">
+                    <div class="gallery-overlay">
+                        <h4>Coding Challenge</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/closing-ceremony.jpg" alt="Lễ bế mạc" data-src="assets/images/closing-ceremony.jpg">
+                    <div class="gallery-overlay">
+                        <h4>Lễ bế mạc</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Đăng ký tham gia</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Điền thông tin để tham gia trại rèn luyện</p>
+            </div>
+            <div class="register-content">
+                <form class="registration-form" id="registrationForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Họ và tên <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-user input-icon"></i>
+                                <input type="text" id="fullName" name="fullName" required>
+                            </div>
+                            <span class="error-message"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-envelope input-icon"></i>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <span class="error-message"></span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Số điện thoại <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-phone input-icon"></i>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <span class="error-message"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="school">Trường/Tổ chức <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-university input-icon"></i>
+                                <input type="text" id="school" name="school" required>
+                            </div>
+                            <span class="error-message"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="experience">Kinh nghiệm lập trình</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-code input-icon"></i>
+                            <select id="experience" name="experience">
+                                <option value="">Chọn mức độ</option>
+                                <option value="beginner">Mới bắt đầu</option>
+                                <option value="intermediate">Trung bình</option>
+                                <option value="advanced">Nâng cao</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="reason">Lý do tham gia</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-comment input-icon"></i>
+                            <textarea id="reason" name="reason" rows="4" placeholder="Hãy chia sẻ lý do bạn muốn tham gia..."></textarea>
+                        </div>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <label>
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <span class="checkmark"></span>
+                            Tôi đồng ý với các điều khoản và điều kiện <span class="required">*</span>
+                        </label>
+                        <span class="error-message"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span class="btn-loader"></span>
+                        <span class="btn-text">Gửi đăng ký</span>
+                    </button>
+                </form>
+                <div class="register-info">
+                    <h3><i class="fas fa-info-circle"></i> Thông tin hữu ích</h3>
+                    <div class="info-item">
+                        <strong>📅 Thời gian:</strong>
+                        <p>15/01/2025 - 25/01/2025 (10 ngày)</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>💰 Học phí:</strong>
+                        <p>Miễn phí cho sinh viên (giới hạn 50 suất)</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>📍 Địa điểm:</strong>
+                        <p>Trường đại học Công Nghệ Thông Tin</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>🎁 Ưu đãi:</strong>
+                        <p>Chứng chỉ hoàn thành, quà tặng và cơ hội thực tập</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Liên hệ với chúng tôi</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Hãy để lại thông tin, chúng tôi sẽ liên hệ với bạn sớm nhất</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>trainingcamp@isptit.edu.vn</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <h4>Điện thoại</h4>
+                            <p>+84 123 456 789</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Địa chỉ</h4>
+                            <p>Hàn Thuyên, khu phố 6 P, Thủ Đức, Hồ Chí Minh</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <h4>Theo dõi chúng tôi</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-icon instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724.058098745968!2d105.782345!3d20.999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ac1750000001%3A0x0!2zSOG7kyBDw7EgQsO0bmcgVsO5bmcgVGhp4bq_bg!5e0!3m2!1svi!2s!4v1690000000000" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>IS Training Camp</h3>
+                    <p>Nơi khơi nguồn đam mê công nghệ và phát triển kỹ năng chuyên môn cho thế hệ trẻ.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Liên kết nhanh</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Trang chủ</a></li>
+                        <li><a href="#about">Giới thiệu</a></li>
+                        <li><a href="#schedule">Lịch trình</a></li>
+                        <li><a href="#gallery">Thư viện</a></li>
+                        <li><a href="#contact">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Liên hệ</h4>
+                    <ul class="footer-contact">
+                        <li>📧 trainingcamp@isptit.edu.vn</li>
+                        <li>📱 +84 123 456 789</li>
+                        <li>📍 Hà Nội, Việt Nam</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Nhận thông báo</h4>
+                    <p>Đăng ký để nhận thông tin mới nhất về các khóa học</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Nhập email của bạn" required>
+                        <button type="submit">Đăng ký</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 IS Training Camp. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">✓</div>
+            <h3>Đăng ký thành công!</h3>
+            <p>Cảm ơn bạn đã đăng ký tham gia IS Training Camp 2025. Chúng tôi sẽ liên hệ với bạn sớm nhất qua email.</p>
+            <button class="btn btn-primary" onclick="closeModal()">Đóng</button>
+            <div class="share-section">
+                <p>Chia sẻ với bạn bè:</p>
+                <div class="share-buttons">
+                    <button class="share-btn facebook" onclick="shareOnFacebook()">
+                        <i class="fab fa-facebook-f"></i> Facebook
+                    </button>
+                    <button class="share-btn twitter" onclick="shareOnTwitter()">
+                        <i class="fab fa-twitter"></i> Twitter
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
+</DOCUMENT>
